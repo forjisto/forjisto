@@ -6,4 +6,4 @@
 Python, PostgreSQL
 
 ## В процессе изучения 
-R, Haskell, C++
+R, Haskell, C++, PowerShell
